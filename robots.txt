@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://goyang.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:e13061410adc9dbab5a1f6c5d500eb25267f1b1294a8fdb83720dc6915be0c33:h3eFpSw+Zii7FXTJQZjnsQ==
